@@ -1,0 +1,98 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Mamy Nantenaina — Développeur full-stack</title>
+<meta name="description" content="Portfolio de Mamy Nantenaina Nomena Fitiavana, étudiant en L3 Génie logiciel à l'ESMIA (Antananarivo) : projets web, mobile et data.">
+<meta property="og:title" content="Mamy Nantenaina — Développeur full-stack">
+<meta property="og:description" content="Projets web, mobile et data. Étudiant en L3 Génie logiciel, ESMIA, Madagascar.">
+<meta property="og:type" content="website">
+<link rel="icon" href="assets/photo.svg">
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:wght@500;700;800&family=Source+Sans+3:wght@400;600&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="css/style.css">
+<script type="application/ld+json">{"@context":"https://schema.org","@type":"Person","name":"Mamy Nantenaina Nomena Fitiavana","alternateName":"Boble","jobTitle":"Développeur full-stack","affiliation":"ESMIA","address":{"@type":"PostalAddress","addressLocality":"Antananarivo","addressCountry":"MG"}}</script>
+</head>
+<body>
+<header class="nav"><div class="wrap bar">
+  <a href="#accueil" class="logo" aria-label="Accueil">MN</a>
+  <nav id="menu" aria-label="Navigation principale">
+    <a href="#apropos" data-i18n="n_about"></a><a href="#competences" data-i18n="n_skills"></a><a href="#projets" data-i18n="n_projects"></a><a href="#parcours" data-i18n="n_path"></a><a href="#services" data-i18n="n_services"></a><a href="#github">GitHub</a><a href="#cv">CV</a><a href="#contact" data-i18n="n_contact"></a>
+  </nav>
+  <div class="tools"><button id="lang" class="ico" aria-label="Changer de langue">EN</button><button id="theme" class="ico" aria-label="Mode sombre / clair">◐</button><button id="burger" class="ico" aria-label="Menu" aria-expanded="false">☰</button></div>
+</div></header>
+
+<main>
+<section id="accueil" class="hero"><div class="wrap hgrid">
+  <div>
+    <p class="role" data-i18n="role"></p>
+    <h1>Mamy Nantenaina<br>Nomena Fitiavana</h1>
+    <p class="type" aria-live="off"><span id="typed"></span><i class="caret"></i></p>
+    <div class="cta">
+      <a class="btn pri" href="#projets" data-i18n="cta1"></a>
+      <a class="btn" href="assets/CV_Nantenaina.pdf" download data-i18n="cta2"></a>
+      <a class="btn" href="#contact" data-i18n="cta3"></a>
+    </div>
+    <p class="soc"><a data-social="github" hidden target="_blank" rel="noopener">GitHub</a><a data-social="linkedin" hidden target="_blank" rel="noopener">LinkedIn</a><a data-social="email">Email</a></p>
+  </div>
+  <aside class="term" aria-label="Aperçu">
+    <img class="photo" src="assets/photo.jpg" alt="Photo de Mamy Nantenaina" width="132" height="132" onerror="this.onerror=null;this.src='assets/photo.svg'">
+    <pre>~/oneil $ cat stack.txt
+backend   spring · laravel · node
+mobile    react native
+data      mysql · postgres · sqlite
+ops       docker · api rest
+~/boble $ <b>build --portfolio</b></pre>
+  </aside>
+</div></section>
+
+<section id="apropos"><div class="wrap">
+  <h2 data-i18n="n_about"></h2>
+  <div class="two">
+    <div><p data-i18n="about"></p>
+      <ul class="stats"><li><b id="s1"></b><span data-i18n="st1"></span></li><li><b id="s2"></b><span data-i18n="st2"></span></li><li><b>3</b><span data-i18n="st3"></span></li></ul></div>
+    <div><h3 data-i18n="qt"></h3><ul class="tags" id="quals"></ul><h3 data-i18n="ht"></h3><ul class="tags" id="hobs"></ul></div>
+  </div>
+</div></section>
+
+<section id="competences" class="alt"><div class="wrap"><h2 data-i18n="n_skills"></h2><div id="skills" class="skills"></div></div></section>
+
+<section id="projets"><div class="wrap">
+  <h2 data-i18n="n_projects"></h2>
+  <div class="filters"><div id="filters" role="group" aria-label="Filtres"></div><input id="search" type="search" data-i18n-ph="search" aria-label="Rechercher"></div>
+  <div id="grid" class="grid"></div><p id="none" hidden data-i18n="none"></p>
+</div></section>
+
+<section id="parcours" class="alt"><div class="wrap"><h2 data-i18n="n_path"></h2><ol id="timeline" class="tl"></ol></div></section>
+<section id="services"><div class="wrap"><h2 data-i18n="n_services"></h2><div id="svc" class="grid g3"></div></div></section>
+
+<section id="github" class="alt"><div class="wrap"><h2>GitHub</h2><div id="gh"></div></div></section>
+
+<section id="cv"><div class="wrap"><h2>CV</h2>
+  <p><a class="btn pri" href="assets/CV_Nantenaina.pdf" download data-i18n="cta2"></a> <a class="btn" href="assets/CV_Nantenaina.pdf" target="_blank" rel="noopener" data-i18n="cvopen"></a></p>
+  <object class="pdf" data="assets/CV_Nantenaina.pdf" type="application/pdf"><p data-i18n="cvfail"></p></object>
+</div></section>
+
+<section id="notes" class="alt"><div class="wrap"><h2 data-i18n="n_notes"></h2><div id="notesList" class="grid"></div></div></section>
+<section id="avis"><div class="wrap"><h2 data-i18n="n_reviews"></h2><div id="reviews" class="grid g3"></div></div></section>
+
+<section id="contact" class="alt"><div class="wrap two">
+  <div><h2 data-i18n="n_contact"></h2><p data-i18n="ctext"></p>
+    <ul class="clist"><li><a id="mail"></a></li><li><a id="tel"></a></li><li><a id="wa" target="_blank" rel="noopener">WhatsApp</a></li><li>Antananarivo, Madagascar</li></ul></div>
+  <form id="form" novalidate>
+    <label><span data-i18n="fname"></span><input name="name" required autocomplete="name"></label>
+    <label><span data-i18n="femail"></span><input name="email" type="email" required autocomplete="email"></label>
+    <label><span data-i18n="fmsg"></span><textarea name="message" rows="5" required></textarea></label>
+    <button class="btn pri" type="submit" data-i18n="send"></button><p id="fstat" role="status"></p>
+  </form>
+</div></section>
+</main>
+
+<footer><div class="wrap foot"><p>© <span id="yr"></span> Mamy Nantenaina Nomena Fitiavana</p><p><a href="#accueil" data-i18n="top"></a></p></div></footer>
+
+<dialog id="modal" aria-labelledby="mt"><div id="mbody"></div><button class="btn" id="mclose" data-i18n="close"></button></dialog>
+<script src="js/data.js"></script>
+<script src="js/script.js"></script>
+</body>
+</html>
